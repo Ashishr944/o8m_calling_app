@@ -81,3 +81,9 @@ supabase secrets set FCM_SERVER_KEY=... # optional
 - Video call billing tick + auto-end
 - Host earnings updated
 # o8m_calling_app
+
+
+
+
+<img width="1440" height="900" alt="Screenshot 2026-02-26 at 3 15 14 PM" src="https://github.com/user-attachments/assets/17c48124-631f-40e5-bb2d-0090d5cc5af4" />
+
