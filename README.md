@@ -87,3 +87,8 @@ supabase secrets set FCM_SERVER_KEY=... # optional
 
 <img width="1440" height="900" alt="Screenshot 2026-02-26 at 3 15 14 PM" src="https://github.com/user-attachments/assets/17c48124-631f-40e5-bb2d-0090d5cc5af4" />
 
+<img width="1440" height="900" alt="Screenshot 2026-02-26 at 3 16 42 PM" src="https://github.com/user-attachments/assets/fd6b6333-0f3b-41d1-9bd1-837d4f82734d" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-26 at 3 17 45 PM" src="https://github.com/user-attachments/assets/20bc97c6-ac69-4bba-aa0e-f58a590531db" />
+
+
